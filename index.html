@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Елена Чигиринова — Talent Intelligence & Executive Search | Tech & AI</title>
+<meta name="description" content="Talent Intelligence Advisor и Executive Search Lead для tech-компаний. Market mapping, salary benchmarking, executive hiring для фаундеров и C-level.">
+<meta name="keywords" content="talent intelligence, executive search, IT recruitment, HR консалтинг, найм C-level, market mapping, tech hiring">
+<meta property="og:title" content="Елена Чигиринова — Talent Intelligence & Executive Search">
+<meta property="og:description" content="Помогаю tech-фаундерам находить и удерживать лучших людей. Data-driven подход, 240+ закрытых позиций, 40+ C-level.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0a;
+  --bg-card: #141414;
+  --bg-card-hover: #1a1a1a;
+  --text: #e8e8e8;
+  --text-muted: #888;
+  --accent: #c8553a;
+  --accent-light: #e07a5f;
+  --border: #222;
+  --gradient-start: #c8553a;
+  --gradient-end: #e07a5f;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  font-size: 16px;
+}
+a { color: var(--accent-light); text-decoration: none; transition: color .2s; }
+a:hover { color: #fff; }
+
+/* NAV */
+nav {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  background: rgba(10,10,10,.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+}
+nav .inner { max-width:1100px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; height:60px; }
+nav .logo { font-weight:700; font-size:1rem; letter-spacing:-.02em; }
+nav .logo span { color: var(--accent-light); }
+nav ul { list-style:none; display:flex; gap:1.5rem; }
+nav ul li a { color: var(--text-muted); font-size:.85rem; font-weight:500; transition: color .2s; }
+nav ul li a:hover { color: #fff; }
+@media(max-width:768px) { nav ul { display:none; } }
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 6rem 2rem 4rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; top: -50%; right: -30%;
+  width: 800px; height: 800px;
+  background: radial-gradient(circle, rgba(200,85,58,.08) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-content { max-width: 750px; position: relative; z-index: 1; }
+.hero-tag {
+  display: inline-block;
+  font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent-light);
+  margin-bottom: 1.5rem;
+  padding: .4rem .8rem;
+  border: 1px solid rgba(200,85,58,.3);
+  border-radius: 4px;
+}
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.03em;
+  margin-bottom: 1.5rem;
+}
+.hero h1 .gradient {
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin-bottom: 2rem;
+}
+.hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn {
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: .9rem;
+  transition: all .25s;
+  cursor: pointer;
+  border: none;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  color: #fff;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(200,85,58,.3); color:#fff; }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.btn-outline:hover { border-color: var(--accent-light); color: var(--accent-light); }
+
+/* METRICS BAR */
+.metrics {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 3rem 2rem;
+}
+.metrics .inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  text-align: center;
+}
+.metric-num {
+  font-size: 2.2rem; font-weight: 700;
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.metric-label { font-size: .8rem; color: var(--text-muted); margin-top: .3rem; }
+
+/* SECTIONS */
+section { padding: 5rem 2rem; }
+section .inner { max-width: 1100px; margin: 0 auto; }
+.section-tag {
+  font-size: .7rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--accent-light); margin-bottom: .5rem;
+}
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700; letter-spacing: -.02em;
+  margin-bottom: 1rem;
+}
+.section-subtitle { color: var(--text-muted); max-width: 600px; margin-bottom: 3rem; }
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all .3s;
+}
+.service-card:hover {
+  border-color: rgba(200,85,58,.3);
+  background: var(--bg-card-hover);
+  transform: translateY(-3px);
+}
+.service-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  background: rgba(200,85,58,.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 1.2rem;
+}
+.service-card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: .6rem; }
+.service-card p { font-size: .9rem; color: var(--text-muted); line-height: 1.6; }
+.service-price {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  padding: .3rem .6rem;
+  border: 1px solid rgba(200,85,58,.2);
+  border-radius: 4px;
+}
+
+/* CASES */
+.cases-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+.case-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+}
+.case-card .case-label {
+  font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--accent-light); margin-bottom: .8rem;
+}
+.case-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: .8rem; }
+.case-card p { font-size: .85rem; color: var(--text-muted); line-height: 1.6; }
+.case-result {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: .85rem;
+  font-weight: 600;
+}
+
+/* ABOUT */
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+@media(max-width:768px) { .about-grid { grid-template-columns: 1fr; } }
+.about-text p { color: var(--text-muted); margin-bottom: 1rem; font-size: .95rem; }
+.about-list { list-style: none; }
+.about-list li {
+  padding: .6rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: .9rem;
+  display: flex; justify-content: space-between;
+}
+.about-list li span:last-child { color: var(--text-muted); font-size: .85rem; }
+
+/* CAREER SERVICES */
+.career-services {
+  background: var(--bg-card);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* BLOG PLACEHOLDER */
+.blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+.blog-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: border-color .3s;
+}
+.blog-card:hover { border-color: rgba(200,85,58,.3); }
+.blog-card .date { font-size: .75rem; color: var(--text-muted); margin-bottom: .6rem; }
+.blog-card h3 { font-size: 1rem; font-weight: 600; margin-bottom: .5rem; line-height: 1.4; }
+.blog-card p { font-size: .85rem; color: var(--text-muted); }
+
+/* CONTACT */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+@media(max-width:768px) { .contact-grid { grid-template-columns: 1fr; } }
+.contact-info p { color: var(--text-muted); margin-bottom: 1.5rem; }
+.contact-links { display: flex; flex-direction: column; gap: .8rem; }
+.contact-link {
+  display: flex; align-items: center; gap: .8rem;
+  padding: .8rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: .9rem;
+  transition: border-color .3s;
+}
+.contact-link:hover { border-color: var(--accent-light); color: var(--text); }
+.contact-link .icon { font-size: 1.1rem; }
+.recommenders {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+}
+.recommenders h3 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; }
+.rec-item { padding: .5rem 0; border-bottom: 1px solid var(--border); font-size: .85rem; }
+.rec-item:last-child { border-bottom: none; }
+.rec-item .rec-role { color: var(--text-muted); }
+
+/* FOOTER */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem;
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <div class="logo">Elena <span>Chigirinova</span></div>
+    <ul>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#cases">Кейсы</a></li>
+      <li><a href="#career">Для соискателей</a></li>
+      <li><a href="#about">Обо мне</a></li>
+      <li><a href="#blog">Блог</a></li>
+      <li><a href="#contact">Контакт</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">Talent Intelligence & Executive Search</div>
+    <h1>Нахожу людей, которые <span class="gradient">меняют бизнес</span></h1>
+    <p>Помогаю tech-фаундерам и C-level принимать кадровые решения на основе данных: market mapping, salary benchmarking, executive search, HR-аналитика. 240+ закрытых позиций, 40+ C-level в IT/AI/Cloud/Infrastructure.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">Обсудить проект</a>
+      <a href="#services" class="btn btn-outline">Услуги</a>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<div class="metrics">
+  <div class="inner">
+    <div>
+      <div class="metric-num">240+</div>
+      <div class="metric-label">Закрытых позиций за 2 года</div>
+    </div>
+    <div>
+      <div class="metric-num">40+</div>
+      <div class="metric-label">C-level / leadership ролей</div>
+    </div>
+    <div>
+      <div class="metric-num">-65%</div>
+      <div class="metric-label">Снижение cost per hire</div>
+    </div>
+    <div>
+      <div class="metric-num">95%</div>
+      <div class="metric-label">Offer acceptance rate</div>
+    </div>
+    <div>
+      <div class="metric-num">92%</div>
+      <div class="metric-label">Retention 12 месяцев</div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="inner">
+    <div class="section-tag">Услуги для компаний</div>
+    <h2 class="section-title">Talent Intelligence для tech-бизнеса</h2>
+    <p class="section-subtitle">Не просто подбор — а стратегические данные для принятия кадровых решений на уровне фаундера и CEO.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">&#128506;</div>
+        <h3>Market Map & Talent Landscape</h3>
+        <p>Анализ 30-50 target-компаний, оргструктур, проектов и стека. Long-list 30-80 имён, shortlist 5-8 кандидатов. Compensation benchmarking Россия / EU / US. Карта рынка и рекомендации для C-level.</p>
+        <div class="service-price">от 80 000 &#8381; / проект</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128269;</div>
+        <h3>In-House Executive Search</h3>
+        <p>Full-cycle поиск C-suite, CEO-1/-2, Head-of ролей в tech, product, data, AI, infrastructure. От intake до сопровождения первых 90 дней. Time-to-hire 35-60 дней vs 90+ по рынку.</p>
+        <div class="service-price">по запросу</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128200;</div>
+        <h3>HR-аудит функции найма</h3>
+        <p>Диагностика TA-процессов, воронки, метрик. Рекомендации по ATS, AI-инструментам, SLA. Дорожная карта трансформации найма из расхода в инвестицию. ROI-модель.</p>
+        <div class="service-price">от 120 000 &#8381; / проект</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128176;</div>
+        <h3>Compensation Strategy & Benchmarking</h3>
+        <p>Data-driven стратегия компенсаций: грейды, вилки, C-level пакеты. Бенчмаркинг по рынку. Квартальное планирование ФОТ. Прозрачность и конкурентоспособность.</p>
+        <div class="service-price">от 60 000 &#8381; / проект</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CASES -->
+<section id="cases" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="inner">
+    <div class="section-tag">Кейсы</div>
+    <h2 class="section-title">Результаты, подтверждённые цифрами</h2>
+    <p class="section-subtitle">Каждый тезис = действие + цифра. Не говорю что умею — показываю что сделала.</p>
+    <div class="cases-grid">
+
+      <div class="case-card">
+        <div class="case-label">Astra Group / IT Infrastructure</div>
+        <h3>Масштабирование с 80 до 240 человек за 2 года</h3>
+        <p>Пришла в компанию с 40% текучестью и отсутствием HR-функции. Построила всё с нуля: executive search, ATS, performance review, грейды, онбординг 30/60/90.</p>
+        <div class="case-result">Текучесть 40% &#8594; 8% &middot; Retention C-level 100% &middot; Выручка x2</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-label">Astra Group / Экономика найма</div>
+        <h3>Отказ от 4 агентств, экономия ~14 млн &#8381;/год</h3>
+        <p>Построила in-house executive search и AI-sourcing pipeline. Заменила 4 агентства собственной командой из 3 рекрутеров. Quality of hire выросло, а cost per hire упал на 65%.</p>
+        <div class="case-result">Cost per hire &#8595;65% &middot; Time-to-hire 35 дней &middot; Offer acceptance 95%</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-label">Мираторг / Executive Search</div>
+        <h3>40+ leadership-позиций за 15 месяцев</h3>
+        <p>Full-cycle executive search для федерального холдинга: CEO, CTO, CFO, CPO, CMO, Head of IT. Международный поиск EU/US/MENA. Запуск экспорта petfood в UAE/Qatar/KSA.</p>
+        <div class="case-result">6-8 C-level/квартал &middot; TTH 35 дней &middot; &#8381;200M+ выручки нового направления</div>
+      </div>
+
+      <div class="case-card">
+        <div class="case-label">BRO Software / HRBP</div>
+        <h3>Коммерческая команда: с 43% текучки до x2 выручки</h3>
+        <p>Data-driven диагностика: ramp time 100+ дней, нет обучения продукту, нет грейдов. Внедрила 30/60/90, performance review, акселераторы. Вырастила миддлов до тимлидов.</p>
+        <div class="case-result">Ramp time 100 &#8594; 45 дней &middot; eNPS +16 п.п. &middot; 0% отсев на испытательном</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CAREER SERVICES -->
+<section id="career" class="career-services">
+  <div class="inner">
+    <div class="section-tag">Для IT-специалистов</div>
+    <h2 class="section-title">Карьерная стратегия с данными рынка</h2>
+    <p class="section-subtitle">Не просто "переписать резюме" — а понять, где вы на рынке, сколько стоите, и как выйти на нужные компании за 90 дней.</p>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">&#128203;</div>
+        <h3>Карьерная стратегия 90 дней</h3>
+        <p>Аудит текущего позиционирования. Анализ вашей конкурентной воронки. Salary benchmark по вашей специализации. Персональный план поиска с конкретными компаниями и каналами. Подготовка к интервью.</p>
+        <div class="service-price">25 000 &#8381;</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#128196;</div>
+        <h3>Аудит и перезапуск резюме</h3>
+        <p>Переписываю резюме под реалии рынка 2026: от "список обязанностей" к "бизнес-результатам с цифрами". Адаптация под конкретную нишу. LinkedIn-профиль. Сопроводительное письмо.</p>
+        <div class="service-price">15 000 &#8381;</div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">&#127908;</div>
+        <h3>Подготовка к интервью</h3>
+        <p>Mock-интервью с обратной связью. Разбор компетенционных вопросов (STAR, кейсы). Стратегия переговоров по зарплате. Анализ конкретного работодателя и подготовка вопросов.</p>
+        <div class="service-price">10 000 &#8381;</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="inner">
+    <div class="section-tag">Обо мне</div>
+    <h2 class="section-title">Елена Чигиринова</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>9 лет в HR, из которых последние 5 — executive search и talent intelligence для технологических компаний. Работаю на стыке данных, бизнеса и людей.</p>
+        <p>Строила HR-функцию с нуля в инфраструктурном IT (Cloud, Storage, Backup, DR), вела executive search для агропромышленного холдинга и международного GameDev, консультировала стартапы и enterprise-компании.</p>
+        <p>Магистр с отличием (МАИ) по экономике труда и HR-аналитике в цифровой экономике. Английский C1. Использую AI/ML-инструменты в sourcing и HR-аналитике с 2023 года.</p>
+        <p>Работаю с данными: Power BI, DataLens, Huntflow ATS, AI-ассистенты для sourcing и скрининга. Каждое решение подкреплено метриками и benchmark.</p>
+      </div>
+      <div>
+        <ul class="about-list">
+          <li><span>Домены</span><span>Cloud, AI/ML, SaaS, FinTech, Infrastructure</span></li>
+          <li><span>Executive Search</span><span>100+ C-level и leadership ролей</span></li>
+          <li><span>Образование</span><span>МАИ, магистр с отличием</span></li>
+          <li><span>Языки</span><span>Русский, English C1</span></li>
+          <li><span>Инструменты</span><span>Huntflow, Power BI, DataLens, AI</span></li>
+          <li><span>Локация</span><span>Москва, гибрид/удалённо</span></li>
+          <li><span>Формат</span><span>In-house, проектно, консалтинг</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+  <div class="inner">
+    <div class="section-tag">Блог</div>
+    <h2 class="section-title">Исследования и экспертиза</h2>
+    <p class="section-subtitle">Аналитика рынка труда, HR-стратегии, данные и инсайты для tech-лидеров и соискателей.</p>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="date">Скоро</div>
+        <h3>Talent Intelligence: как я анализирую рынок перед executive search</h3>
+        <p>Пошаговый разбор методологии: от 50 target-компаний до shortlist из 5 кандидатов.</p>
+      </div>
+      <div class="blog-card">
+        <div class="date">Скоро</div>
+        <h3>Рынок труда IT 2026: кого ищут, кого не берут, и при чём тут AI</h3>
+        <p>Data-driven обзор: hh-индекс, зарплаты, конкуренция, тренды найма.</p>
+      </div>
+      <div class="blog-card">
+        <div class="date">Скоро</div>
+        <h3>Почему ваш executive search стоит вам миллионы</h3>
+        <p>Кейс: как отказ от 4 агентств и построение in-house функции сэкономил 14 млн &#8381;/год.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="inner">
+    <div class="section-tag">Контакт</div>
+    <h2 class="section-title">Обсудить проект</h2>
+    <div class="contact-grid">
+      <div>
+        <p class="contact-info">Открыта к проектной работе, консалтингу и in-house позициям в tech-компаниях на стадии масштабирования. Пишите — отвечаю в течение дня.</p>
+        <div class="contact-links">
+          <a href="https://t.me/ElenaChix" class="contact-link" target="_blank">
+            <span class="icon">&#9993;</span> Telegram: @ElenaChix
+          </a>
+          <a href="mailto:chixhelena@gmail.com" class="contact-link">
+            <span class="icon">&#128231;</span> chixhelena@gmail.com
+          </a>
+          <a href="https://linkedin.com/in/elenaexecit" class="contact-link" target="_blank">
+            <span class="icon">&#128100;</span> LinkedIn: /in/elenaexecit
+          </a>
+          <a href="tel:+79803346560" class="contact-link">
+            <span class="icon">&#128222;</span> +7 (980) 334-65-60
+          </a>
+        </div>
+      </div>
+      <div class="recommenders">
+        <h3>Рекомендатели</h3>
+        <div class="rec-item">Boris E. <span class="rec-role">— CEO, BRO Software</span></div>
+        <div class="rec-item">Andrey K. <span class="rec-role">— CEO/Founder, RuBackup & Astra</span></div>
+        <div class="rec-item">Mikhail F. <span class="rec-role">— CTO, Astra Linux</span></div>
+        <div class="rec-item">Alexander T. <span class="rec-role">— Director of Software Engineering</span></div>
+        <div class="rec-item" style="color: var(--text-muted); font-size:.8rem; padding-top:.8rem; border-bottom:none;">+ ещё 3 рекомендателя. Контакты по запросу.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Елена Чигиринова &middot; Talent Intelligence & Executive Search &middot; Москва</p>
+</footer>
+
+</body>
+</html>
